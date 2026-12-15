@@ -109,6 +109,8 @@ Offen: Zuordnung der Karten zu den Steckplätzen J10–J13. Datumsstempel im Geh
 
 ![Netzteil mit 50-poliger Buchse für die Hauptplatine](fotos/36-netzteil-buchse-50-polig.jpg)
 
+![Chassisboden mit Erdungskontakten (Drahtgestrick) für die Hauptplatine](fotos/37-chassisboden-erdungskontakte.jpg)
+
 ## Hinweise zur 5250-Karte
 
 
