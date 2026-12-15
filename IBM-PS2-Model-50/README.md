@@ -27,14 +27,15 @@ Micro-Channel-PC, seit 20–30 Jahren nicht mehr in Betrieb. Geplant als Twinax-
 | 5 | Laufwerks-Anschlussplatine („B“-Schacht) für Nr. 4 | IBM ASM P/N 72X6755, Aufdruck GEB-2294V-0 S, Barcode B1BC0348901, Aufkleber „TAB austria“, im ALPS-Laufwerksrahmen mit Klarsichtabdeckung | rechter Laufwerksschacht (leer von vorne) | ungeprüft |
 | 6 | 5250 Emulation Adapter/MC | 69X6283 | nicht eingebaut (die drei Steckplätze belegen Nr. 3, 4 und 9) | Kabel 69X6287 und Software fehlen |
 | 7 | Netzteil | Model No. AA13620, IBM P/N 6278214, E.C. A58568, Serial 620047800, Datum B8749, Made in UK; Eingang 100–125 V 3 A / 200–240 V 1,5 A, 50/60 Hz; 50-poliger Stecker (Pin 1 −12 V, Pins 3–13 ungerade +12 V, Pins 15–47 ungerade +5 V, Pins 2–48 gerade Masse, Pin 49 System Status, Pin 50 Power Good); zusätzlich Label 55 DBO 246159 | rechts | ungeprüft |
-| 10 | Hauptplatine (Planar) | Label 90X9151 18500132 55, Seriennummer 2035911 0407; vier MCA-Steckplätze J10–J13; BIOS in vier Intel-EPROMs D27256 (ZM13–ZM16) mit IBM-Etiketten 90X7420, 90X7423, 90X7426, 90X7429 (datiert 30.11./7.12.1987); Diskettencontroller NEC D765AC; Sicherung 250 V / 3 A auf der Platine; handschriftliche Aufkleber auf zwei Chips („CPU“, „P GU“) | Chassisboden | ungeprüft |
+| 10 | Hauptplatine (Planar) | Label 90X9151 18500132 55, Seriennummer 2035911 0407; vier MCA-Steckplätze J10–J13; BIOS in vier Intel-EPROMs D27256 (ZM13–ZM16) mit IBM-Etiketten 90X7420, 90X7423, 90X7426, 90X7429 (datiert 30.11./7.12.1987); Diskettencontroller NEC D765AC; Sicherung 250 V / 3 A auf der Platine; handschriftliche Aufkleber auf zwei Chips („CPU“, „P GU“); Leiterplatten-Aufdruck Unterseite 90X6866 01 C, © IBM Corp. 1987; Videospeicher 8 × Hitachi 50464CP-12 (Datum 8744); steckt mit verzinnter Kartenrandleiste direkt in der 50-poligen Netzteilbuchse | Chassisboden | ungeprüft (Netzteilkontakte leicht angelaufen, vor dem Einschalten reinigen) |
 | 11 | Arbeitsspeicher | 2 Speichermodule mit je 9 × OKI M41256A (256K × 1); daneben 4 unbestückte Positionen „SPARE“; Gesamtgröße zeigt der Selbsttest (Model 50: 1 MB ab Werk) | Hauptplatine, hinten rechts | ungeprüft |
 | 12 | Lüfter | ASSY NO 90X6680, EC A58505, Vendor Code 7810, Date Code 5787 (handschriftlich) | vorne mittig, über der Hauptplatine | ungeprüft (verstaubt, reinigen) |
 | 13 | Laufwerksträger | Stempel 72X6832, mit Lautsprecher und Batteriehalter | über der Hauptplatine | — |
+| 14 | Gehäuserahmen hinten | Stempel P.N. 90X8153 (überstempelt), Datumsstempel 30 NOV 1987, 15 DEC 1987, 17 DEC 1987 | Rückwand | — |
 | 9 | Festplattenadapter ST-506 (MFM), Micro Channel | FRU P/N 90X8642, Aufdruck 6127881B (spätere Ausführung, Original beim 8550-021), Platine Rückseite 71009345B; 50-polige Kartenrandbuchse J1 für die Festplatte, Intel 8051 als Controller, MC3486P | Micro-Channel-Steckplatz | ungeprüft |
 | 8 | Batterie (Uhr/CMOS) | Varta Photo Special CR-P2, Lithium 6 V, Made in Japan; kein Original, wurde also schon einmal getauscht; kein Auslaufen sichtbar | Halter am Lautsprecher, vorne links | Spannung messen, ggf. ersetzen (CR-P2 ist weiterhin erhältlich) |
 
-Offen: Zuordnung der Karten zu den Steckplätzen J10–J13. Datumsstempel im Gehäuse: 17 DEC 1987.
+Offen: Zuordnung der Karten zu den Steckplätzen J10–J13. Datumsstempel im Gehäuse: 30.11., 15.12. und 17.12.1987.
 
 ## Fotos
 
@@ -97,6 +98,16 @@ Offen: Zuordnung der Karten zu den Steckplätzen J10–J13. Datumsstempel im Geh
 ![BIOS-EPROMs 90X7420–90X7429](fotos/30-bios-eproms-90X7420-7429.jpg)
 
 ![Hauptplatinen-Label 90X9151](fotos/31-hauptplatine-label-90X9151.jpg)
+
+![Gehäuserahmen mit Stempel 90X8153 und Datumsstempeln Nov./Dez. 1987](fotos/32-chassis-stempel-90X8153-dez-1987.jpg)
+
+![Hauptplatine Unterseite, Aufdruck 90X6866](fotos/33-hauptplatine-unterseite-90X6866.jpg)
+
+![Netzteil-Kontaktleiste der Hauptplatine und Videospeicher](fotos/34-hauptplatine-netzteilkontakte-vram.jpg)
+
+![Netzteil-Kontaktleiste Unterseite](fotos/35-hauptplatine-netzteilkontakte-unterseite.jpg)
+
+![Netzteil mit 50-poliger Buchse für die Hauptplatine](fotos/36-netzteil-buchse-50-polig.jpg)
 
 ## Hinweise zur 5250-Karte
 
