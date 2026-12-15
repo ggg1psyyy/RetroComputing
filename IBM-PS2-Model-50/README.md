@@ -2,16 +2,56 @@
 
 Micro-Channel-PC, seit 20–30 Jahren nicht mehr in Betrieb. Geplant als Twinax-Konsole für die [AS/400 9404](../IBM-AS400-9404/).
 
-## Karten
+**Stand 15.12.2026:** Dokumentation vor dem ersten Einschalten. Ein HP dc7900 mit Debian und internem Diskettenlaufwerk dient zum Lesen und Schreiben der Disketten (Referenzdiskette, Treiber).
 
-| Karte | Teilenummer | Funktion | Stand |
-|---|---|---|---|
-| 5250 Emulation Adapter/MC (System 36/38 Workstation Emulation Adapter/A, frühe Version, lang) | 69X6283 | Twinax-Anschluss, macht den PC zum 5250-Terminal | vorhanden, Kabel 69X6287 und Software fehlen |
-| 5.25" External Diskette Drive Adapter/A | ASM 72X6753 / FRU 72X6758 | Anschluss eines externen 360-KB-Laufwerks (IBM 4869) über DC-37 | vorhanden |
+## Systemübersicht
 
-![Diskettenadapter 72X6758](fotos/01-diskette-adapter-72X6758.jpg)
+| Merkmal | Wert |
+|---|---|
+| Typ | IBM Personal System/2 Model 50, Type 8550 (laut Festplatte und 1,44-MB-Laufwerk vermutlich 8550-021) |
+| Hersteller | IBM U.K. Ltd., Greenock, Scotland; © 1981, 1987 |
+| Seriennummer | Label „TYPE BK“, MH13762(N), BK55-0093531 |
+| Stromaufnahme | 100–125 V~ 2,7 A / 200–240 V~ 1,4 A, 50/60 Hz, GS-Zeichen |
+| Front | 3,5-Zoll-Diskettenlaufwerk 1,44 MB, leerer Laufwerksschacht, Netzschalter, Betriebs- und Festplatten-LED |
+| Rückseite | Schlüsselschalter (Gehäuse), 2× PS/2 (Tastatur/Maus), seriell (DB25), parallel (DB25), VGA (DB15); 3 Slotblenden für Micro-Channel-Karten |
+| Zustand außen | leichte Rostflecken an Deckel und Rückwand, sonst vollständig |
+
+## Inventar
+
+| Nr. | Teil | Kennzeichnung | Einbauort | Stand |
+|---|---|---|---|---|
+| 1 | Festplatte 20 MB (ST-506) | IBM P/N 90X6806, Type 30, Modell WD-325N, MLC A07282, Made by IBM Japan, Barcode B1 AA1 310704 | Festplattenschacht über der Hauptplatine | ungeprüft (Stiction-Gefahr) |
+| 2 | 3,5-Zoll-Diskettenlaufwerk 1,44 MB | Jumper DS 0–3 auf der Platine | Front links | ungeprüft |
+| 3 | 3Com EtherLink/MC TP (Netzwerkkarte, 10BASE-T + AUI) | © 1990 3Com, Rev. G, ASICs 6408-01 (1989), Label 3AFS0966 ELMCTP, Made in U.S.A. | Micro-Channel-Steckplatz, Blende mit RJ45 und DB15 | ungeprüft |
+| 4 | 5.25" External Diskette Drive Adapter/A | ASM 72X6753 / FRU 72X6758, FCC ID ANO9SA4869002, Made in Japan | Micro-Channel-Steckplatz, Blende mit DC-37 | ungeprüft |
+| 5 | Laufwerks-Anschlussplatine („B“-Schacht) für Nr. 4 | Aufdruck GEB-2294V-0 S (vermutlich Drive Connector Asm 72X6755) | rechter Laufwerksschacht (leer von vorne) | ungeprüft |
+| 6 | 5250 Emulation Adapter/MC | 69X6283 | noch zu klären | Kabel 69X6287 und Software fehlen |
+| 7 | Netzteil | Label 55 DBO 246159 | rechts | ungeprüft |
+
+Offen: Hauptplatine (Planar) mit Speicher und Batterie/Uhrenbaustein, Festplattenadapter, Belegung der Steckplätze und welche Karte im dritten Slot steckt.
+
+## Fotos
+
+![Front](fotos/01-front.jpg)
+
+![Rückseite mit Anschlüssen und drei Karten](fotos/02-rueckseite.jpg)
+
+![Typenschild Type 8550](fotos/03-typenschild-8550.jpg)
+
+![Seriennummer-Label](fotos/04-seriennummer-label.jpg)
+
+![Innenansicht: Karten links, Festplatte Mitte, Diskettenlaufwerk und Anschlussplatine vorne, Netzteil rechts](fotos/05-innenansicht.jpg)
+
+![Festplatte WD-325N, P/N 90X6806, 20 MB](fotos/06-festplatte-wd-325n-90X6806.jpg)
+
+![3Com EtherLink/MC TP](fotos/07-3com-etherlink-mc-tp.jpg)
+
+![3Com EtherLink/MC TP Rückseite mit Label](fotos/08-3com-etherlink-mc-tp-rueckseite.jpg)
+
+![Diskettenadapter 72X6758](fotos/10-diskette-adapter-72X6758.jpg)
 
 ## Hinweise zur 5250-Karte
+
 
 - Die frühen Versionen 69X6282, 69X6283 und 69X6292 haben laut ardent-tool bekannte Probleme in 95xx-Systemen (Ersatz dort: 69X6294); das Model 50 ist davon nicht betroffen.
 - Mögliche Software: IBM Enhanced 5250 Emulation Program, PC Support/400 (Workstation Function). Ob sie mit der frühen Karte laufen, ist noch offen.
@@ -23,6 +63,30 @@ Micro-Channel-PC, seit 20–30 Jahren nicht mehr in Betrieb. Geplant als Twinax-
 - Netzteil zuerst über einen Glühbirnen-Vorschalttester einschalten.
 - Batterie bzw. Uhrenbaustein auf ausgelaufene Zellen prüfen.
 - Festplatte: Gefahr von „Stiction“; möglichst vorher ein Abbild ziehen.
+
+## Disketten unter Linux
+
+Lesen alter Disketten mit `ddrescue` (Mapfile erlaubt Wiederholungen nur an fehlerhaften Stellen):
+
+```
+sudo ddrescue -d -n /dev/fd0 diskette.img diskette.map
+```
+
+```
+sudo ddrescue -d -r3 /dev/fd0 diskette.img diskette.map
+```
+
+Schreiben eines Abbilds (z. B. Referenzdiskette, RAW-IMA-Format von ardent-tool) und Kontrolle:
+
+```
+sudo dd if=REFDISK.IMA of=/dev/fd0 bs=512 conv=sync status=progress
+```
+
+```
+sudo cmp REFDISK.IMA /dev/fd0
+```
+
+Referenzdiskette für das 8550: Model 50/60 Reference Disk v1.08 (rf5060a), siehe [ardent-tool 8550](https://ardent-tool.com/8550/Planar.html).
 
 ## Quellen
 
