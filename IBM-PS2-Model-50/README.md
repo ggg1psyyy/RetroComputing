@@ -20,16 +20,17 @@ Micro-Channel-PC, seit 20–30 Jahren nicht mehr in Betrieb. Geplant als Twinax-
 
 | Nr. | Teil | Kennzeichnung | Einbauort | Stand |
 |---|---|---|---|---|
-| 1 | Festplatte 20 MB (ST-506) | IBM P/N 90X6806, Type 30, Modell WD-325N, MLC A07282, Made by IBM Japan, Barcode B1 AA1 310704 | Festplattenschacht über der Hauptplatine | ungeprüft (Stiction-Gefahr) |
+| 1 | Festplatte 20 MB (ST-506) | IBM P/N 90X6806, Type 30, Modell WD-325N, MLC A07282, Made by IBM Japan, Barcode B1 AA1 310704, Frontaufkleber N000462362, Kartenrandstecker (50 Pol) mit Schlitten und Abschirmblech, rote Aktivitäts-LED vorne | Festplattenschacht über der Hauptplatine | ungeprüft (Stiction-Gefahr) |
 | 2 | 3,5-Zoll-Diskettenlaufwerk 1,44 MB | ALPS DFL713A01A, IBM P/N 90X6766, EC A58560, Barcode B1BA0 549220, 12 V 0,25 A / 5 V 0,2 A; Jumper DS 0–3 und TP | Front links | ungeprüft |
 | 3 | 3Com EtherLink/MC TP (Netzwerkkarte, 10BASE-T + AUI) | © 1990 3Com, Rev. G, ASICs 6408-01 (1989), Label 3AFS0966 ELMCTP, Made in U.S.A. | Micro-Channel-Steckplatz, Blende mit RJ45 und DB15 | ungeprüft |
 | 4 | 5.25" External Diskette Drive Adapter/A | ASM 72X6753 / FRU 72X6758, Platine PY276A, FCC ID ANO9SA4869002, Made in Japan, Barcode B1BD0348898; Treiber MC3487P (J8822), DC-37-Buchse P3, Flachbandanschluss P2 | Micro-Channel-Steckplatz, Blende mit DC-37 | ungeprüft |
 | 5 | Laufwerks-Anschlussplatine („B“-Schacht) für Nr. 4 | IBM ASM P/N 72X6755, Aufdruck GEB-2294V-0 S, Barcode B1BC0348901, Aufkleber „TAB austria“, im ALPS-Laufwerksrahmen mit Klarsichtabdeckung | rechter Laufwerksschacht (leer von vorne) | ungeprüft |
-| 6 | 5250 Emulation Adapter/MC | 69X6283 | noch zu klären | Kabel 69X6287 und Software fehlen |
+| 6 | 5250 Emulation Adapter/MC | 69X6283 | nicht eingebaut (die drei Steckplätze belegen Nr. 3, 4 und 9) | Kabel 69X6287 und Software fehlen |
 | 7 | Netzteil | Label 55 DBO 246159 | rechts | ungeprüft |
+| 9 | Festplattenadapter ST-506 (MFM), Micro Channel | FRU P/N 90X8642, Aufdruck 6127881B (spätere Ausführung, Original beim 8550-021), Platine Rückseite 71009345B; 50-polige Kartenrandbuchse J1 für die Festplatte, Intel 8051 als Controller, MC3486P | Micro-Channel-Steckplatz | ungeprüft |
 | 8 | Batterie (Uhr/CMOS) | Varta Photo Special CR-P2, Lithium 6 V, Made in Japan; kein Original, wurde also schon einmal getauscht; kein Auslaufen sichtbar | Halter am Lautsprecher, vorne links | Spannung messen, ggf. ersetzen (CR-P2 ist weiterhin erhältlich) |
 
-Offen: Hauptplatine (Planar) mit Speicher, Festplattenadapter, Belegung der Steckplätze und welche Karte im dritten Slot steckt.
+Offen: Detailfotos der Hauptplatine (Planar, Speicher, Typ 1 oder 2), Zuordnung der Karten zu den einzelnen Steckplätzen, Netzteil-Typenschild (Aufkleber 55 DBO 246159 sichtbar).
 
 ## Fotos
 
@@ -70,6 +71,14 @@ Offen: Hauptplatine (Planar) mit Speicher, Festplattenadapter, Belegung der Stec
 ![Anschlussplatine 72X6755 Rückseite](fotos/19-anschlussplatine-72X6755-rueckseite.jpg)
 
 ![Anschlussplatine 72X6755 im Laufwerksrahmen](fotos/20-anschlussplatine-72X6755-vorderseite.jpg)
+
+![Festplattenadapter 90X8642 (6127881B) und Festplatte WD-325N](fotos/21-festplattenadapter-90X8642-und-festplatte.jpg)
+
+![Festplattenadapter Rückseite und Festplatte Unterseite im Schlitten](fotos/22-festplattenadapter-und-festplatte-unterseite.jpg)
+
+![Festplatte Front mit LED, Aufkleber N000462362](fotos/23-festplatte-front-led-N000462362.jpg)
+
+![Chassis ohne Laufwerke: Hauptplatine links, Netzteil rechts](fotos/24-chassis-ohne-laufwerke-planar-netzteil.jpg)
 
 ## Hinweise zur 5250-Karte
 
@@ -112,5 +121,6 @@ Referenzdiskette für das 8550: Model 50/60 Reference Disk v1.08 (rf5060a), sieh
 ## Quellen
 
 - [ardent-tool: 5250 Emulation Adapter/A](https://www.ardent-tool.com/comms/5250.html)
+- [ardent-tool: 8550 HDD Adapters](https://ardent-tool.com/8550/HDD_Adapters.html)
 - [ardent-tool: Known Problems (System 36/38 Emulation Adapter)](http://www.ardent-tool.com/trouble/Problems.html)
 - [Computing History: IBM MCA 5.25" 360KB External Diskette Adapter](https://www.computinghistory.org.uk/det/46123/IBM-MCA-5-25-360KB-External-Diskette-Adapter/)
