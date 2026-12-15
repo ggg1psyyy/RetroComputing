@@ -24,7 +24,7 @@ Hinweis: DDR2 und DDR3 haben beide 240 Pins, die Kerbe sitzt aber an einer ander
 | 10 | 1 | 256 MB | TMC „256M SDRAM PC 133“ | Mosel Vitelic V54C3256164VBT7 (256 Mbit, 16M×16) | PC133 | 2002/44 | Händleretikett 1151/004 | [Foto](fotos/10-tmc-256mb-pc133-mosel-vitelic.jpg) |
 | 11 | 1 | 128 MB | No-Name 1664S1TG8-K „3.3V PC-100“ | GL SDRAM GP6LC16M44TG-8 | PC100 | 1999/35 | Modulcode 16M×64 → 128 MB; Chiphersteller unklar | [Foto](fotos/11-gl-sdram-1664s1tg8-pc100.jpg) |
 | 12 | 1 | 256 MB | No-Name „256MB/133MHz“, 256MB 16X8 SDR133-4L P | Hersteller unleserlich, -75 | PC133 | QC 2001/10 | Made in Taiwan, Etikett beschädigt | [Foto](fotos/12-noname-256mb-sdr133-4l.jpg) |
-| 13 | 1 | 64 MB* | No-Name (Etikett „P 99“, Monat 9 gelocht) | 8× Micron MT48LC8M8A2TG-8S (64 Mbit, 8M×8) | PC100 | 1999/22 | *64 MB bei einseitiger Bestückung | [Foto](fotos/13-micron-mt48lc8m8a2-pc100.jpg) |
+| 13 | 1 | 64 MB | No-Name (Etikett „P 99“, Monat 9 gelocht) | 8× Micron MT48LC8M8A2TG-8S (64 Mbit, 8M×8) | PC100 | 1999/22 | einseitig, 8 Chips | [Foto](fotos/13-micron-mt48lc8m8a2-pc100.jpg) |
 | 14 | 1 | 64 MB | MEC 8MX64PC-100 | 8× HM5264805TTB60 PC100-322-60 (64 Mbit, 8M×8) | PC100 | 1999/20 | Etikett 9907 | [Foto](fotos/14-mec-8mx64-pc100-hyundai.jpg) |
 | 15 | 1 | 64 MB | Hyundai (Etikett „SNI PC Abg“) | 8× Hyundai GM72V66841ET7K (64 Mbit, 8M×8) | PC100 | 2000/22 | aus einem Siemens-Nixdorf-PC | [Foto](fotos/15-hyundai-gm72v66841et7k-sni.jpg) |
 | 16 | 1 | 256 MB | No-Name, handschriftlich „PC133-256“ | „DRAM 8M44X-PC133“ (umgelabelt) | PC133 | – | Preisaufkleber „115,-“ | [Foto](fotos/16-noname-dram-8m44x-pc133.jpg) |
