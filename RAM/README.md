@@ -2,7 +2,7 @@
 
 Lose Speichermodule im Bestand, identifiziert anhand von Etiketten und Chipbeschriftungen (Stand: Dezember 2026). Alle Module sind ungetestet, sofern nicht anders vermerkt.
 
-**Gesamt: 28 Module** – 11× SDRAM, 5× DDR, 5× DDR2, 7× DDR3
+**Gesamt: 31 Module** – 11× SDRAM, 5× DDR, 5× DDR2, 10× DDR3
 
 ## Übersicht
 
@@ -11,7 +11,7 @@ Lose Speichermodule im Bestand, identifiziert anhand von Etiketten und Chipbesch
 | SDR-SDRAM (PC100/PC133) | 168-pin DIMM | 3,3 V | 11 | 1.792 MB |
 | DDR (PC2100/PC266) | 184-pin DIMM | 2,5 V | 5 | 2.816 MB |
 | DDR2 (PC2-5300/PC2-6400) | 240-pin DIMM | 1,8 V | 5 | 6.656 MB |
-| DDR3 (PC3-12800) | 240-pin DIMM | 1,5 V | 7 | 18 GB |
+| DDR3 (PC3-10600/PC3-12800) | 240-pin DIMM | 1,5 V | 10 | 30 GB |
 
 Hinweis: DDR2 und DDR3 haben beide 240 Pins, die Kerbe sitzt aber an einer anderen Stelle – nicht vertauschbar.
 
@@ -55,6 +55,8 @@ Hinweis: DDR2 und DDR3 haben beide 240 Pins, die Kerbe sitzt aber an einer ander
 |---|---|---|---|---|---|---|---|---|
 | 19 | 2 | je 4 GB (8 GB) | Corsair Vengeance CMZ16GX3M4X1600C9 ver2.12 | – | DDR3-1600, 9-9-9-24 | – | 2 von 4 Modulen eines 16-GB-Kits (4×4 GB); S/N 443822, 443824 | [Foto](fotos/19-corsair-vengeance-cmz16gx3m4x1600c9.jpg) |
 | 20 | 5 | je 2 GB (10 GB) | Samsung M378B5773DH0-CK0 | 1Rx8, Chips K4B2G0846D | PC3-12800U-11-11-A1 (DDR3-1600) | 2012/14 | alle gleiche Charge | [Foto](fotos/20-samsung-m378b5773dh0-ck0.jpg) |
+| 21 | 1 | 4 GB | Micron MT16JTF51264AZ-1G6M1 | 2Rx8, Chips Micron D9PFJ (2 Gbit, 256M×8) | PC3-12800U-11-11-B1 (DDR3-1600) | 2012/05 | Etikett DPAB6MF014 | [Foto](fotos/21-micron-mt16jtf51264az-1g6m1.jpg) |
+| 22 | 2 | je 4 GB (8 GB) | Kingmax FLFF65F-C8KL9 CEES | Chips Kingmax KFC8FMLBF-DXX-15A | DDR3-1333 (PC3-10600) | PCB 2012/03 | S/N ZC2023306078, ZC2023306121; Händleretikett „Speicher 4GB DDR3 1333 KINGMAX“ 40170011 | [Foto](fotos/22-kingmax-flff65f-c8kl9.jpg) |
 
 ## Hinweise
 

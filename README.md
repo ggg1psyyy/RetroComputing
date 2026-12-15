@@ -9,4 +9,4 @@ Dokumentation meiner Restaurierungsprojekte an alter Hardware: Fotos, Teilenumme
 
 ## Teile-Inventar
 
-- [RAM](RAM/) – 28 lose Speichermodule (SDRAM, DDR, DDR2, DDR3)
+- [RAM](RAM/) – 31 lose Speichermodule (SDRAM, DDR, DDR2, DDR3)
