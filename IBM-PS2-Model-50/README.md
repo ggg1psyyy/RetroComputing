@@ -119,6 +119,15 @@ Offen: Zuordnung der Karten zu den Steckplätzen J10–J13. Datumsstempel im Geh
 - Das Kabel zur Twinax-Box ist vermutlich passiv (zwei Adern plus Schirm); die Belegung muss an der Karte noch ermittelt werden. Am Leitungsende ist eine Terminierung nötig.
 - Für die Konfiguration wird die Referenzdiskette des PS/2 und die passende ADF-Datei der Karte benötigt.
 
+## Testprotokoll
+
+| Datum | Aufbau | Ergebnis |
+|---|---|---|
+| 15.12.2026 | Hauptplatine, Laufwerks-Anschlussplatine, Lüfter; keine Karten, keine Laufwerke; Glühlampe in Serie | Lampen schwach, Lüfter läuft, LED blinkt; Netzteil und Hauptplatine nehmen normal Strom auf |
+| 15.12.2026 | wie oben, mit VGA-Monitor; ohne Glühlampe (mit Lampe reichte die Leistung nicht) | Selbsttest: **1024 KB OK**, Fehler 301 (Tastatur), 601 (Diskette, kein Laufwerk), 161 (Batterie leer), 163 (Datum/Uhrzeit nicht gesetzt) |
+
+![Erster Selbsttest: 1024 KB OK, 301, 601, 161, 163](fotos/38-erster-post-1024kb-301-601-161-163.jpg)
+
 ## Vor dem ersten Einschalten
 
 - Netzteil zuerst über einen Glühbirnen-Vorschalttester einschalten.
