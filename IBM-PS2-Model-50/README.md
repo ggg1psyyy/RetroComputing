@@ -21,7 +21,7 @@ Micro-Channel-PC, seit 20–30 Jahren nicht mehr in Betrieb. Geplant als Twinax-
 | Nr. | Teil | Kennzeichnung | Einbauort | Stand |
 |---|---|---|---|---|
 | 1 | Festplatte 20 MB (ST-506) | IBM P/N 90X6806, Type 30, Modell WD-325N, MLC A07282, Made by IBM Japan, Barcode B1 AA1 310704, Frontaufkleber N000462362, Kartenrandstecker (50 Pol) mit Schlitten und Abschirmblech, rote Aktivitäts-LED vorne | Festplattenschacht über der Hauptplatine | ungeprüft (Stiction-Gefahr) |
-| 2 | 3,5-Zoll-Diskettenlaufwerk 1,44 MB | ALPS DFL713A01A, IBM P/N 90X6766, EC A58560, Barcode B1BA0 549220, 12 V 0,25 A / 5 V 0,2 A; Jumper DS 0–3 und TP | Front links | ungeprüft |
+| 2 | 3,5-Zoll-Diskettenlaufwerk 1,44 MB | ALPS DFL713A01A, IBM P/N 90X6766, EC A58560, Barcode B1BA0 549220, 12 V 0,25 A / 5 V 0,2 A; Jumper DS 0–3 und TP; Platine PY237E | Front links | **defekt**: Kopfschlitten-Schrittmotor bewegte sich nicht (Bootversuch scheitert nach wenigen Seeks), beim Zerlegen am 15.12.2026 beide Flexkabel der Köpfe abgerissen |
 | 3 | 3Com EtherLink/MC TP (Netzwerkkarte, 10BASE-T + AUI) | © 1990 3Com, Rev. G, ASICs 6408-01 (1989), Label 3AFS0966 ELMCTP, Made in U.S.A. | Micro-Channel-Steckplatz, Blende mit RJ45 und DB15 | ungeprüft |
 | 4 | 5.25" External Diskette Drive Adapter/A | ASM 72X6753 / FRU 72X6758, Platine PY276A, FCC ID ANO9SA4869002, Made in Japan, Barcode B1BD0348898; Treiber MC3487P (J8822), DC-37-Buchse P3, Flachbandanschluss P2 | Micro-Channel-Steckplatz, Blende mit DC-37 | ungeprüft |
 | 5 | Laufwerks-Anschlussplatine („B“-Schacht) für Nr. 4 | IBM ASM P/N 72X6755, Aufdruck GEB-2294V-0 S, Barcode B1BC0348901, Aufkleber „TAB austria“, im ALPS-Laufwerksrahmen mit Klarsichtabdeckung | rechter Laufwerksschacht (leer von vorne) | ungeprüft |
@@ -125,8 +125,15 @@ Offen: Zuordnung der Karten zu den Steckplätzen J10–J13. Datumsstempel im Geh
 |---|---|---|
 | 15.12.2026 | Hauptplatine, Laufwerks-Anschlussplatine, Lüfter; keine Karten, keine Laufwerke; Glühlampe in Serie | Lampen schwach, Lüfter läuft, LED blinkt; Netzteil und Hauptplatine nehmen normal Strom auf |
 | 15.12.2026 | wie oben, mit VGA-Monitor; ohne Glühlampe (mit Lampe reichte die Leistung nicht) | Selbsttest: **1024 KB OK**, Fehler 301 (Tastatur), 601 (Diskette, kein Laufwerk), 161 (Batterie leer), 163 (Datum/Uhrzeit nicht gesetzt) |
+| 15.12.2026 | mit Diskettenlaufwerk, Reference Disk v1.08 (rf5060a.img, unter Linux geschrieben und mit cmp geprüft) | 161, 163, zwei Pieptöne, Laufwerk macht nur wenige Seeks und gibt auf; Schlitten-Schrittmotor bewegt sich nicht. Beim Zerlegen Flexkabel der Köpfe abgerissen |
 
 ![Erster Selbsttest: 1024 KB OK, 301, 601, 161, 163](fotos/38-erster-post-1024kb-301-601-161-163.jpg)
+
+![Diskettenlaufwerk Platine PY237E mit Kopfschlitten](fotos/39-diskettenlaufwerk-platine-py237e-kopfschlitten.jpg)
+
+![Kopfschlitten mit abgerissenem Flexkabel](fotos/40-kopfschlitten-flexkabel-gerissen.jpg)
+
+![Kopfschlitten Detail](fotos/41-kopfschlitten-flexkabel-gerissen-detail.jpg)
 
 ## Vor dem ersten Einschalten
 
