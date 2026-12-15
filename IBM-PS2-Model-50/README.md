@@ -8,7 +8,7 @@ Micro-Channel-PC, seit 20–30 Jahren nicht mehr in Betrieb. Geplant als Twinax-
 
 | Merkmal | Wert |
 |---|---|
-| Typ | IBM Personal System/2 Model 50, Type 8550 (laut Festplatte und 1,44-MB-Laufwerk vermutlich 8550-021) |
+| Typ | IBM Personal System/2 Model 50, Type 8550-021 (Label am Chassis: TYPE 8550-021, BK55-0093531) |
 | Hersteller | IBM U.K. Ltd., Greenock, Scotland; © 1981, 1987 |
 | Seriennummer | Label „TYPE BK“, MH13762(N), BK55-0093531 |
 | Stromaufnahme | 100–125 V~ 2,7 A / 200–240 V~ 1,4 A, 50/60 Hz, GS-Zeichen |
@@ -21,14 +21,15 @@ Micro-Channel-PC, seit 20–30 Jahren nicht mehr in Betrieb. Geplant als Twinax-
 | Nr. | Teil | Kennzeichnung | Einbauort | Stand |
 |---|---|---|---|---|
 | 1 | Festplatte 20 MB (ST-506) | IBM P/N 90X6806, Type 30, Modell WD-325N, MLC A07282, Made by IBM Japan, Barcode B1 AA1 310704 | Festplattenschacht über der Hauptplatine | ungeprüft (Stiction-Gefahr) |
-| 2 | 3,5-Zoll-Diskettenlaufwerk 1,44 MB | Jumper DS 0–3 auf der Platine | Front links | ungeprüft |
+| 2 | 3,5-Zoll-Diskettenlaufwerk 1,44 MB | ALPS DFL713A01A, IBM P/N 90X6766, EC A58560, Barcode B1BA0 549220, 12 V 0,25 A / 5 V 0,2 A; Jumper DS 0–3 und TP | Front links | ungeprüft |
 | 3 | 3Com EtherLink/MC TP (Netzwerkkarte, 10BASE-T + AUI) | © 1990 3Com, Rev. G, ASICs 6408-01 (1989), Label 3AFS0966 ELMCTP, Made in U.S.A. | Micro-Channel-Steckplatz, Blende mit RJ45 und DB15 | ungeprüft |
-| 4 | 5.25" External Diskette Drive Adapter/A | ASM 72X6753 / FRU 72X6758, FCC ID ANO9SA4869002, Made in Japan | Micro-Channel-Steckplatz, Blende mit DC-37 | ungeprüft |
-| 5 | Laufwerks-Anschlussplatine („B“-Schacht) für Nr. 4 | Aufdruck GEB-2294V-0 S (vermutlich Drive Connector Asm 72X6755) | rechter Laufwerksschacht (leer von vorne) | ungeprüft |
+| 4 | 5.25" External Diskette Drive Adapter/A | ASM 72X6753 / FRU 72X6758, Platine PY276A, FCC ID ANO9SA4869002, Made in Japan, Barcode B1BD0348898; Treiber MC3487P (J8822), DC-37-Buchse P3, Flachbandanschluss P2 | Micro-Channel-Steckplatz, Blende mit DC-37 | ungeprüft |
+| 5 | Laufwerks-Anschlussplatine („B“-Schacht) für Nr. 4 | IBM ASM P/N 72X6755, Aufdruck GEB-2294V-0 S, Barcode B1BC0348901, Aufkleber „TAB austria“, im ALPS-Laufwerksrahmen mit Klarsichtabdeckung | rechter Laufwerksschacht (leer von vorne) | ungeprüft |
 | 6 | 5250 Emulation Adapter/MC | 69X6283 | noch zu klären | Kabel 69X6287 und Software fehlen |
 | 7 | Netzteil | Label 55 DBO 246159 | rechts | ungeprüft |
+| 8 | Batterie (Uhr/CMOS) | Varta Photo Special CR-P2, Lithium 6 V, Made in Japan; kein Original, wurde also schon einmal getauscht; kein Auslaufen sichtbar | Halter am Lautsprecher, vorne links | Spannung messen, ggf. ersetzen (CR-P2 ist weiterhin erhältlich) |
 
-Offen: Hauptplatine (Planar) mit Speicher und Batterie/Uhrenbaustein, Festplattenadapter, Belegung der Steckplätze und welche Karte im dritten Slot steckt.
+Offen: Hauptplatine (Planar) mit Speicher, Festplattenadapter, Belegung der Steckplätze und welche Karte im dritten Slot steckt.
 
 ## Fotos
 
@@ -49,6 +50,26 @@ Offen: Hauptplatine (Planar) mit Speicher und Batterie/Uhrenbaustein, Festplatte
 ![3Com EtherLink/MC TP Rückseite mit Label](fotos/08-3com-etherlink-mc-tp-rueckseite.jpg)
 
 ![Diskettenadapter 72X6758](fotos/10-diskette-adapter-72X6758.jpg)
+
+![Diskettenadapter 72X6758 gesamt, Platine PY276A](fotos/11-diskette-adapter-72X6758-gesamt.jpg)
+
+![Laufwerksbänke von vorne, Label TYPE 8550-021](fotos/12-laufwerksbaenke-front-8550-021.jpg)
+
+![Diskettenlaufwerk Unterseite, P/N 90X6766](fotos/13-diskettenlaufwerk-90X6766-unterseite.jpg)
+
+![Diskettenlaufwerk ALPS DFL713A01A](fotos/14-diskettenlaufwerk-alps-dfl713a01a.jpg)
+
+![Diskettenlaufwerk Oberseite](fotos/15-diskettenlaufwerk-oberseite.jpg)
+
+![Diskettenlaufwerk Seite mit Barcode](fotos/16-diskettenlaufwerk-seite-barcode.jpg)
+
+![Diskettenlaufwerk Rückseite mit Platinenstecker](fotos/17-diskettenlaufwerk-rueckseite.jpg)
+
+![Batterie Varta CR-P2 6 V](fotos/18-batterie-varta-cr-p2.jpg)
+
+![Anschlussplatine 72X6755 Rückseite](fotos/19-anschlussplatine-72X6755-rueckseite.jpg)
+
+![Anschlussplatine 72X6755 im Laufwerksrahmen](fotos/20-anschlussplatine-72X6755-vorderseite.jpg)
 
 ## Hinweise zur 5250-Karte
 
